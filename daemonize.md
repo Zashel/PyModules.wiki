@@ -16,6 +16,7 @@ It returns the thread, so you can handle it however you want:
 
 Like before, here is the code:
 
+    from threading import Thread    
     def daemonize(function):
         '''
         Make a function run asyncronously in a parallel thread
