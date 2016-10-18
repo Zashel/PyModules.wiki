@@ -12,6 +12,7 @@ _Do you still use 3.5" drives?_
 
 And here is the initial code uploaded, if you want to copy-paste:
 
+    import os
     class PathError(Exception):
         pass
     def search_win_drive(path):
