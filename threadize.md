@@ -16,7 +16,7 @@ It gives you the thread so you can join in whenever you've finished:
     <class 'threading.Thread'>
     >>> thread.join()
 
-Don't forget to exit the infinite loop if you have done one. Remind me to talk to you about races.
+Don't forget to exit the infinite loop if you have done one. Either way it'll be block forever.
 
 Here is the code, if you like it:
 
@@ -34,3 +34,5 @@ Here is the code, if you like it:
             return t
         return inner
         _threadize.__name__ = function.__name__
+
+ Remind me to talk to you about races.
